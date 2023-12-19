@@ -7,10 +7,10 @@ This will serve as a loose roadmap and/or (for the items with subtasks) a previe
 The titles all finish the sentence: _When this user story is done, the user will be able to ..._
 
 1. Test themselves on a single flashcard
-  1. Read a prompt
-  1. Type an answer
-  1. Submit an answer
-  1. Receive feedback
+    1. Read a prompt
+    1. Type an answer
+    1. Submit an answer
+    1. Receive feedback
 1. Test themselves on multiple flashcards
 1. Retry the flashcards they missed until they get it right
 1. View their final score for the session
