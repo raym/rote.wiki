@@ -1,12 +1,12 @@
 Welcome to the rote wiki!
 
 This is a personal project I started in December 2023 with the goals of practicing:
-1. Extreme Programming
-1. Vite
-1. Playwright
-1. SolidJS
-1. Vitest
-1. Building non-Node Microservices (looking at Java, but TBD)
+1. ~~Extreme Programming~~ Getting shit done
+1. ~~Vite~~ Python
+1. ~~Playwright~~ tui-test
+1. ~~SolidJS~~
+1. ~~Vitest~~ pytest
+1. ~~Building non-Node Microservices (looking at Python, but TBD)~~ eventually
 1. Synthesizing my feelings into action (being my own customer)
 1. Communicating my vision ahead of time (product requirements)
 1. Iterating on plans for executing my vision (user stories & coding interfaces)
